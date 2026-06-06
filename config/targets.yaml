@@ -1,0 +1,27 @@
+# Target Sky Locations Definitions
+# ================================
+# This file defines the sky locations to analyze.
+# Each entry is a location with its coordinates and metadata.
+#
+# Structure:
+#   SkyLocationName:
+#     title: Display Name
+#     ra: Right Ascension (degrees, 0-360)
+#     dec: Declination (degrees, -90 to +90)
+#
+# USAGE:
+#   - Copy/rename to *.yaml
+#   - Add your sky locations with correct coordinates
+#   - Reference in command line: python tweedleDEE.py -d SkyLocationName
+
+# Example Sky Locations from Fermi catalog
+
+  No1:
+    title:        'No1'
+    ra:           2.05481
+    dec:          -34.58
+  
+  No2:
+    title:        'No2'
+    ra:           86.3747
+    dec:          34.7171
